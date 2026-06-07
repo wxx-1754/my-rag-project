@@ -1,0 +1,33 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: my-rag-backend
+  ai:
+    model:
+      chat: openai
+      embedding: openai
+    openai:
+      api-key: ${DASHSCOPE_API_KEY:}
+      base-url: https://dashscope.aliyuncs.com/compatible-mode
+      chat:
+        completions-path: /v1/chat/completions
+        options:
+          model: qwen-plus
+          temperature: 0.2
+      embedding:
+        embeddings-path: /v1/embeddings
+        options:
+          model: text-embedding-v4
+          dimensions: 1024
+
+rag:
+  vector-store-file: ./data/vector-store.json
+  chunk-size: 500
+  chunk-overlap: 100
+  default-top-k: 5
+  default-similarity-threshold: 0.5
+  default-candidate-top-k: 10
+  default-final-top-k: 3
+  hybrid-vector-weight: 0.7

@@ -1,0 +1,11 @@
+spring:
+  ai:
+    openai:
+      api-key: test-key
+
+rag:
+  vector-store-file: ./target/test-data/vector-store.json
+  chunk-size: 500
+  chunk-overlap: 100
+  default-top-k: 5
+  default-similarity-threshold: 0.5

@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+dist/
+target/
+.env
+.env.*
+.impeccable/
+my-rag-backend/data/
+my-rag-backend/target/
+my-rag-frontend/dist/
+my-rag-frontend/node_modules/
